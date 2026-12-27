@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A Sheem addon that plays full songs from NetEase Cloud Music.">
+<title>NetEase for Sheem</title>
+<style>
+	:root {
+		--bg: #141210;
+		--text: #ece7e1;
+		--muted: #a39c93;
+		--accent: #e5604f;
+		--accent-hover: #f0705e;
+		--line: #2c2823;
+	}
+	* { box-sizing: border-box; }
+	body {
+		margin: 0;
+		min-height: 100vh;
+		display: grid;
+		place-items: center;
+		background: var(--bg);
+		color: var(--text);
+		font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+		line-height: 1.6;
+		-webkit-font-smoothing: antialiased;
+	}
+	main {
+		max-width: 34rem;
+		padding: 3rem 1.5rem;
+	}
+	h1 {
+		margin: 0 0 0.5rem;
+		font-size: 2rem;
+		line-height: 1.2;
+		letter-spacing: -0.01em;
+		text-wrap: balance;
+	}
+	.lede {
+		margin: 0 0 1.5rem;
+		font-size: 1.125rem;
+		color: var(--muted);
+		text-wrap: pretty;
+	}
+	a {
+		color: var(--accent);
+		text-decoration: none;
+	}
+	a:hover { color: var(--accent-hover); }
+	.actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75rem;
+		margin: 0 0 2rem;
+	}
+	.button {
+		display: inline-block;
+		padding: 0.6rem 1.1rem;
+		border-radius: 8px;
+		font-weight: 600;
+		transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+	}
+	.button.solid {
+		background: var(--accent);
+		color: #1c0f0c;
+	}
+	.button.solid:hover {
+		background: var(--accent-hover);
+		color: #1c0f0c;
+	}
+	.button.ghost {
+		border: 1px solid var(--line);
+		color: var(--text);
+	}
+	.button.ghost:hover {
+		border-color: var(--muted);
+		color: var(--text);
+	}
+	ul {
+		margin: 0 0 2rem;
+		padding-inline-start: 1.25rem;
+		color: var(--muted);
+	}
+	li { margin-block: 0.35rem; }
+	li strong { color: var(--text); font-weight: 600; }
+	footer {
+		border-top: 1px solid var(--line);
+		padding-top: 1rem;
+		font-size: 0.875rem;
+		color: var(--muted);
+	}
+</style>
+</head>
+<body>
+<main>
+	<h1>NetEase for Sheem</h1>
+	<p class="lede">Plays full songs from NetEase Cloud Music inside <a href="https://music.sheem.co">Sheem</a>, a music app you can restyle.</p>
+	<p class="actions">
+		<a class="button solid" href="https://music.sheem.co/addons">Add to Sheem</a>
+		<a class="button ghost" href="manifest.json">See the manifest</a>
+	</p>
+	<ul>
+		<li><strong>Finds the same recording</strong> by title, artist and length.</li>
+		<li><strong>Returns the best quality first</strong>, up to lossless.</li>
+		<li><strong>No keys or accounts.</strong> The free tier of any host is enough.</li>
+	</ul>
+	<footer>MIT licensed. Built on the <a href="https://github.com/sheemco/sheem">Sheem addon kit</a>. Songs belong to NetEase and their rights holders.</footer>
+</main>
+</body>
+</html>

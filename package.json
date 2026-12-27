@@ -1,0 +1,14 @@
+{
+	"name": "sheem-netease",
+	"private": true,
+	"type": "module",
+	"license": "MIT",
+	"description": "A Sheem addon that plays songs from NetEase Cloud Music",
+	"scripts": {
+		"dev": "wrangler dev",
+		"deploy": "wrangler deploy"
+	},
+	"devDependencies": {
+		"wrangler": "^4.173.0"
+	}
+}
